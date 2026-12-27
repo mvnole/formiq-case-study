@@ -15,7 +15,7 @@ A match forecast is easy to display. The harder question is whether it would hav
 
 ## What the tests showed
 
-In the version 9 historical comparison, the model's average estimate for 1,022 selections was **40.9%**. The observed hit rate was **29.4%**. The simulated return was **−14.1%**. This subset was selected for disagreement with the market, so it cannot establish accuracy across all matches.
+In the version 9 historical comparison, the model's average estimate for 1,022 selections was **43.3%**. The market estimate averaged **31.4%**. The observed hit rate was **29.4%**. The simulated return was **−14.1%**. This subset was selected for disagreement with the market, so it cannot establish accuracy across all matches.
 
 That gap is why I treat a large disagreement as a reason to check data coverage, team identity and calibration before interpreting the result.
 
